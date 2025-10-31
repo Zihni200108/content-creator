@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Volkhov"', "serif"],
+                    },
+                },
+            },
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="navbar bg-base-100 container m-auto w-[90%]">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h8m-8 6h16" />
+                        </svg>
+                    </div>
+
+                </div>
+                <a class="btn btn-ghost text-xl">daisyUI</a>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                 <ul class="menu menu-horizontal px-1">
+          <li><a href="index.html">Segment Penjualan</a></li>
+          <li><a href="page-2.html">Niche Produk</a></li>
+          <li><a href="page-3.html">Platform Marketplace</a></li>
+          <li><a href="page-5.html">Margin & Profit</a></li>
+          <li><a href="page-4.html">Tiktok</a></li>
+        </ul>
+            </div>
+            <div class="navbar-end">
+                <!-- Open the modal using ID.showModal() method -->
+                <button class="btn px-3 bg-[orange] text-white" onclick="my_modal_1.showModal()">
+                    open modal
+                </button>
+                <dialog id="my_modal_1" class="modal">
+                    <div class="modal-box max-w-5xl">
+                        <img src="assets/img/hero.png" class="w-full rounded-3xl border border-white" alt="" />
+                        <div class="modal-action">
+                            <form method="dialog">
+                                <!-- if there is a button in form, it will close the modal -->
+                                <button class="btn">Close</button>
+                            </form>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </div>
+    </header>
+
+    <div class="container m-auto mt-3 mb-[80px]">
+        <img src="assets/img/page2hero.png" class="w-full rounded-3xl border border-white" alt="" />
+    </div>
+
+
+
+
+    <div
+        class="max-w-2xl mb-[130px] mx-auto bg-[#4cb286] border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700">
+        <a href="#">
+            <img class="rounded-t-lg" src="assets/img/bawahhero.jpg" alt="" />
+        </a>
+        <div class="px-12 py-8">
+            <a href="#">
+                <h5 class="mx-auto mb-5 text-4xl font-bold tracking-tight font-display text-white dark:text-white">Apa
+                    itu niche produk?</h5>
+            </a>
+            <p class="mb-3 font-normal text-white dark:text-gray-400">
+                Niche produk adalah kategori atau segmen pasar yang spesifik, <br> dengan target pembeli yang punya
+                minat atau kebutuhan tertentu. <br> <br>
+                Contoh: bukan sekadar jual “skincare”, tapi lebih spesifik <br> seperti “skincare untuk kulit sensitif
+                remaja” atau “produk skincare <br> natural tanpa alkohol”.
+            </p>
+            <p class="mb-3 font-normal text-white dark:text-gray-400">
+                Dengan niche, sebuah toko akan mempunya identitas yang jelas dan <br> lebih mudah ditemukan oleh calon
+                pembeli yang benar-benar butuh <br> produk terkait.
+            </p>
+        </div>
+    </div>
+
+
+    <h2 class="font-display text-5xl text-[#000] text-center pb-10">
+        Pentingnya Menentukan Niche
+    </h2>
+
+    <div
+        class="container mx-auto bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700">
+        <div class="sm:hidden">
+            <label for="tabs" class="sr-only">Select tab</label>
+            <select id="tabs"
+                class="bg-red-100 border-0 border-b border-gray-200 text-gray-900 text-sm rounded-t-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-green-500 dark:focus:border-green-500">
+                <option>POIN 1</option>
+                <option>POIN 2</option>
+                <option>POIN 3</option>
+            </select>
+        </div>
+        <ul class="hidden text-sm font-medium text-center text-gray-500 divide-x divide-gray-200 rounded-lg sm:flex dark:divide-gray-600 dark:text-gray-400 rtl:divide-x-reverse"
+            id="fullWidthTab" data-tabs-toggle="#fullWidthTabContent" role="tablist">
+            <li class="w-full">
+                <button id="stats-tab" data-tabs-target="#stats" type="button" role="tab" aria-controls="stats"
+                    aria-selected="true"
+                    class="!text-white inline-block w-full p-4 rounded-ss-lg bg-[#4cb286] hover:bg-gray-100 focus:outline-none dark:bg-gray-700 dark:hover:bg-gray-600">POIN
+                    1</button>
+            </li>
+            <li class="w-full">
+                <button id="about-tab" data-tabs-target="#about" type="button" role="tab" aria-controls="about"
+                    aria-selected="false"
+                    class="!text-white inline-block w-full p-4  bg-[#4cb286] hover:bg-gray-100 focus:outline-none dark:bg-gray-700 dark:hover:bg-gray-600">POIN
+                    2</button>
+            </li>
+            <li class="w-full">
+                <button id="faq-tab" data-tabs-target="#faq" type="button" role="tab" aria-controls="faq"
+                    aria-selected="false"
+                    class="!text-white inline-block w-full p-4 rounded-se-lg bg-[#4cb286] hover:bg-gray-100 focus:outline-none dark:bg-gray-700 dark:hover:bg-gray-600">POIN
+                    3</button>
+            </li>
+        </ul>
+        <div id="fullWidthTabContent" class="border-t border-gray-200 dark:border-gray-600">
+            <div class="hidden p-4 bg-white rounded-lg md:p-8 dark:bg-gray-800" id="stats" role="tabpanel"
+                aria-labelledby="stats-tab">
+                <h2 class="mb-5 text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white">Bersaing lebih
+                    fokus</h2>
+                <ul role="list" class="space-y-4 text-gray-500 dark:text-gray-400">
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">
+                            Tidak perlu ikut bersaing di pasar yang terlalu luas atau penuh pemain besar.
+                        </span>
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Kamu bisa menarget pembeli yang benar-benar butuh produkmu.</span>
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Lebih mudah memahami tren dan kebutuhan spesifik dari segmen
+                            tersebut.</span>
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Fokus di niche tertentu membuat strategi promosi dan pengelolaan
+                            stok lebih efisien.</span>
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Dengan kompetisi yang lebih sempit, peluang toko kamu untuk cepat
+                            dikenal jadi lebih besar.</span>
+                    </li>
+
+                </ul>
+            </div>
+            <div class="hidden p-4 bg-white rounded-lg md:p-8 dark:bg-gray-800" id="about" role="tabpanel"
+                aria-labelledby="about-tab">
+                <h2 class="mb-5 text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white">Membangun citra
+                    toko yang kuat</h2>
+                <!-- List -->
+                <ul role="list" class="space-y-4 text-gray-500 dark:text-gray-400">
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Pembeli akan lebih mudah mengingat toko yang punya spesialisasi
+                            jelas.
+
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Citra toko yang konsisten (dari produk, foto, sampai gaya
+                            komunikasi) membuat pelanggan lebih percaya.</span>
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Niche yang spesifik membantu menciptakan brand identity yang kuat
+                            dan profesional.
+                        </span>
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Semakin lama, toko bisa jadi rujukan utama untuk kategori produk
+                            tersebut.</span>
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Reputasi yang terbentuk dari fokus niche seringkali membuat pembeli
+                            datang kembali (repeat order).</span>
+                        </span>
+
+                    </li>
+                </ul>
+            </div>
+            <div class="hidden p-4 bg-white rounded-lg md:p-8 dark:bg-gray-800" id="faq" role="tabpanel"
+                aria-labelledby="about-faq">
+                <h2 class="mb-5 text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white">Efisien dalam
+                    promosi</h2>
+                <ul role="list" class="space-y-4 text-gray-500 dark:text-gray-400">
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Kamu tahu dengan jelas siapa target pasar dan bagaimana cara
+                            menjangkaunya.
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Anggaran iklan bisa difokuskan ke audiens yang paling
+                            relevan.</span>
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Pembuatan konten jadi lebih mudah karena temanya sudah terarah
+                            sesuai niche.
+                        </span>
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Analisis performa iklan lebih akurat karena datanya tidak tercampur
+                            dengan segmen lain.
+                        </span>
+                    </li>
+                    <li class="flex space-x-2 rtl:space-x-reverse items-center">
+                        <svg class="shrink-0 w-3.5 h-3.5 text-green-600 dark:text-green-500" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5Zm3.707 8.207-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L9 10.586l3.293-3.293a1 1 0 0 1 1.414 1.414Z" />
+                        </svg>
+                        <span class="leading-tight">Efisiensi promosi membantu menekan biaya dan meningkatkan ROI
+                            (return on investment).</span>
+
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="container m-auto mt-[200px]">
+        <img src="assets/img/page2banner.png" class="w-full rounded-3xl border border-white" alt="" />
+    </div>
+
+
+
+    <div
+        class="m-auto mt-[50px] mb-[100px] w-full max-w-lg p-4 bg-white border border-gray-200 rounded-lg shadow-sm sm:p-8 dark:bg-gray-800 dark:border-gray-700">
+        <div class="flex items-center justify-between mb-4">
+            <h5 class="text-xl font-bold leading-none text-gray-900 dark:text-white">Contoh Niche Potensial</h5>
+            <a href="#" class="text-sm font-medium text-blue-600 hover:underline dark:text-blue-500">
+                Market
+            </a>
+        </div>
+        <div class="flow-root">
+            <ul role="list" class="divide-y divide-gray-200 dark:divide-gray-700">
+                <li class="py-3 sm:py-4">
+                    <div class="flex items-center">
+                        <div class="shrink-0">
+                            <img class="w-8 h-8 rounded-full" src="/assets/img/features.png" alt="Neil image">
+                        </div>
+                        <div class="flex-1 min-w-0 ms-4">
+                            <p class="text-sm font-medium text-gray-900 truncate dark:text-white">
+                                Aksesoris motor khusus touring
+                            </p>
+                            <p class="text-sm text-gray-500 truncate dark:text-gray-400">
+                                Top Niche Otomotif
+                            </p>
+                        </div>
+                        <div class="inline-flex items-center text-base font-semibold text-gray-900 dark:text-white">
+                            25–45
+                            <br>
+                            tahun
+                        </div>
+                    </div>
+                </li>
+                <li class="py-3 sm:py-4">
+                    <div class="flex items-center ">
+                        <div class="shrink-0">
+                            <img class="w-8 h-8 rounded-full" src="/assets/img/features.png" alt="Bonnie image">
+                        </div>
+                        <div class="flex-1 min-w-0 ms-4">
+                            <p class="text-sm font-medium text-gray-900 truncate dark:text-white">
+                                Baju muslim anak perempuan premium
+                            </p>
+                            <p class="text-sm text-gray-500 truncate dark:text-gray-400">
+                                Top Fashion Anak
+                            </p>
+                        </div>
+                        <div class="inline-flex items-center text-base font-semibold text-gray-900 dark:text-white">
+                            25–35
+                            <br>
+                            tahun
+                        </div>
+                    </div>
+                </li>
+                <li class="py-3 sm:py-4">
+                    <div class="flex items-center">
+                        <div class="shrink-0">
+                            <img class="w-8 h-8 rounded-full" src="/assets/img/features.png" alt="Michael image">
+                        </div>
+                        <div class="flex-1 min-w-0 ms-4">
+                            <p class="text-sm font-medium text-gray-900 truncate dark:text-white">
+                                Skincare pria anti-minyak
+                            </p>
+                            <p class="text-sm text-gray-500 truncate dark:text-gray-400">
+                                Top Grooming Pria
+                            </p>
+                        </div>
+                        <div class="inline-flex items-center text-base font-semibold text-gray-900 dark:text-white">
+                            18–35
+                            <br>
+                            tahun
+                        </div>
+                    </div>
+                </li>
+                <li class="py-3 sm:py-4">
+                    <div class="flex items-center ">
+                        <div class="shrink-0">
+                            <img class="w-8 h-8 rounded-full" src="/assets/img/features.png" alt="Lana image">
+                        </div>
+                        <div class="flex-1 min-w-0 ms-4">
+                            <p class="text-sm font-medium text-gray-900 truncate dark:text-white">
+                                Perlengkapan dekorasi rumah estetik
+                            </p>
+                            <p class="text-sm text-gray-500 truncate dark:text-gray-400">
+                                Top Home Living
+                            </p>
+                        </div>
+                        <div class="inline-flex items-center text-base font-semibold text-gray-900 dark:text-white">
+                            20–35
+                            <br>
+                            tahun
+                        </div>
+                    </div>
+                </li>
+                <li class="pt-3 pb-0 sm:pt-4">
+                    <div class="flex items-center ">
+                        <div class="shrink-0">
+                            <img class="w-8 h-8 rounded-full" src="/assets/img/features.png" alt="Thomas image">
+                        </div>
+                        <div class="flex-1 min-w-0 ms-4">
+                            <p class="text-sm font-medium text-gray-900 truncate dark:text-white">
+                                Snack sehat rendah kalori
+                            </p>
+                            <p class="text-sm text-gray-500 truncate dark:text-gray-400">
+                                Top Food & Beverage
+                            </p>
+                        </div>
+                        <div class="inline-flex items-center text-base font-semibold text-gray-900 dark:text-white">
+                            20-40 <br> Tahun
+                        </div>
+
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+
+
+
+    <div
+        class="container max-w-2xl mb-[100px] mx-auto p-6 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700">
+        <figure class="max-w-screen-md mx-auto text-center">
+            <svg class="w-10 h-10 mx-auto mb-3 text-gray-400 dark:text-gray-600" aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 14">
+                <path
+                    d="M6 0H2a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3H2a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Zm10 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3h-1a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Z" />
+            </svg>
+            <blockquote>
+                <p class="text-2xl italic font-medium text-gray-900 dark:text-white">"Menentukan niche bukan berarti
+                    membatasi diri, tapi justru membuat arah jualan itu lebih jelas, mudah berkembang, dan punya
+                    pelanggan yang loyal."</p>
+            </blockquote>
+            <figcaption class="flex items-center justify-center mt-6 space-x-3 rtl:space-x-reverse">
+                <img class="w-6 h-6 rounded-full" src="assets/img/user.png" alt="profile picture">
+                <div class="flex items-center divide-x-2 rtl:divide-x-reverse divide-gray-500 dark:divide-gray-700">
+                    <cite class="pe-3 font-medium text-gray-900 dark:text-white">Zihni</cite>
+                    <cite class="ps-3 text-sm text-gray-500 dark:text-gray-400">Bimacommerce</cite>
+                </div>
+            </figcaption>
+        </figure>
+    </div>
+
+
+
+
+    <footer class="footer footer-horizontal footer-center bg-[#4cb286] text-white p-10">
+        <aside>
+            <svg width="50" height="50" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd"
+                clip-rule="evenodd" class="inline-block fill-current">
+                <path
+                    d="M22.672 15.226l-2.432.811.841 2.515c.33 1.019-.209 2.127-1.23 2.456-1.15.325-2.148-.321-2.463-1.226l-.84-2.518-5.013 1.677.84 2.517c.391 1.203-.434 2.542-1.831 2.542-.88 0-1.601-.564-1.86-1.314l-.842-2.516-2.431.809c-1.135.328-2.145-.317-2.463-1.229-.329-1.018.211-2.127 1.231-2.456l2.432-.809-1.621-4.823-2.432.808c-1.355.384-2.558-.59-2.558-1.839 0-.817.509-1.582 1.327-1.846l2.433-.809-.842-2.515c-.33-1.02.211-2.129 1.232-2.458 1.02-.329 2.13.209 2.461 1.229l.842 2.515 5.011-1.677-.839-2.517c-.403-1.238.484-2.553 1.843-2.553.819 0 1.585.509 1.85 1.326l.841 2.517 2.431-.81c1.02-.33 2.131.211 2.461 1.229.332 1.018-.21 2.126-1.23 2.456l-2.433.809 1.622 4.823 2.433-.809c1.242-.401 2.557.484 2.557 1.838 0 .819-.51 1.583-1.328 1.847m-8.992-6.428l-5.01 1.675 1.619 4.828 5.011-1.674-1.62-4.829z">
+                </path>
+            </svg>
+            <p class="font-bold">
+                ZHN Development.
+                <br />
+            </p>
+            <p>Copyright © 2025 - All right reserved</p>
+        </aside>
+        <nav>
+            <div class="grid grid-flow-col gap-4">
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        class="fill-current">
+                        <path
+                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z">
+                        </path>
+                    </svg>
+                </a>
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        class="fill-current">
+                        <path
+                            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z">
+                        </path>
+                    </svg>
+                </a>
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        class="fill-current">
+                        <path
+                            d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+        </nav>
+    </footer>
+
+
+</body>
+
+</html>
